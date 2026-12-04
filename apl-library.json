@@ -1,0 +1,20 @@
+{
+  "name": "django_pg_migration_tools",
+  "package": "django_pg_migration_tools",
+  "version": "1.0.0",
+  "title": "مكتبة django_pg_migration_tools — مكتبة django_pg_migration_tools للغة APL للغة APL",
+  "description": "مكتبة django_pg_migration_tools للغة APL. كلمات عربية للغة APL تلف حزمة django_pg_migration_tools.",
+  "entry": "django_pg_migration_tools_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django_pg_migration_tools"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_pg_migration_tools"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_pg_migration_tools"
+}

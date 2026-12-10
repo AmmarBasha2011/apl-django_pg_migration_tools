@@ -3,7 +3,7 @@
  "package": "django_pg_migration_tools",
  "version": "1.0.0",
  "title": "مكتبة django_pg_migration_tools للغة APL",
- "description": "مكتبة django_pg_migration_tools للغة APL. كلمات عربية للغة APL تلف حزمة django_pg_migration_tools.",
+ "description": "ترحيلات Django على PostgreSQL أكثر أمانًا بأسماء عربية: مهلات الاستعلامات والأقفال.",
  "entry": "django_pg_migration_tools_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
